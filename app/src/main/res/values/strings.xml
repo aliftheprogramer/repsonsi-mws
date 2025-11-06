@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Kelas Mobile Programing</string>
+
+    <!-- Hints -->
+    <string name="hint_name">Nama</string>
+    <string name="hint_address">Alamat</string>
+    <string name="hint_age">Usia</string>
+    <string name="hint_whatsapp">No. WhatsApp</string>
+    <string name="hint_npm">NPM</string>
+
+    <!-- Labels / buttons -->
+    <string name="label_pilihan">Pilih materi:</string>
+    <string name="option_a">Teori</string>
+    <string name="option_b">Praktik</string>
+    <string name="button_submit">Kirim</string>
+    <string name="button_back">Kembali</string>
+
+    <!-- Result labels -->
+    <string name="result_name">Nama:</string>
+    <string name="result_address">Alamat:</string>
+    <string name="result_age">Usia:</string>
+    <string name="result_whatsapp">No. WhatsApp:</string>
+    <string name="result_options">Opsi:</string>
+    <string name="result_npm">NPM:</string>
+
+    <!-- Formatted result strings to avoid concatenation in code -->
+    <string name="result_name_value">Nama: %1$s</string>
+    <string name="result_address_value">Alamat: %1$s</string>
+    <string name="result_age_value">Usia: %1$s</string>
+    <string name="result_whatsapp_value">No. WhatsApp: %1$s</string>
+    <string name="result_npm_value">NPM: %1$s</string>
+
+    <!-- Messages -->
+    <string name="toast_empty_input">Silakan isi kolom Nama terlebih dahulu</string>
+
+    <!-- Yes/No -->
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+
+    <!-- Toolbar title -->
+    <string name="toolbar_title">kelas Mobile Programing</string>
+</resources>
